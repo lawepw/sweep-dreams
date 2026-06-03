@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Sweep Dreams",
+    "slug": "sweep-dreams",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "sweepdreams",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.sweepdreams.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Used to show your position relative to street cleaning restrictions."
+      }
+    },
+    "android": {
+      "package": "com.sweepdreams.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "@maplibre/maplibre-react-native",
+      "expo-router",
+      "expo-location",
+      "expo-asset"
+    ],
+    "assets": [
+      "./assets/boston.pmtiles"
+    ]
+  }
+}

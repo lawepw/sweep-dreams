@@ -1,0 +1,17 @@
+{
+  "_note": "Manual parking lane overrides for streets not yet tagged in OSM. Contribute these back to OSM after field verification. left/right = relative to OSM way direction; use 'east'/'west'/'north'/'south' in the note for clarity.",
+  "overrides": [
+    {
+      "name": "West Cedar Street",
+      "leftParking": "no",
+      "rightParking": "lane",
+      "_note": "Parking on eastern side only (right/odd side, toward Acorn St). Verified by resident 2026-05-30. TODO: add to OSM."
+    },
+    {
+      "name": "Willow Street",
+      "leftParking": "lane",
+      "rightParking": "no",
+      "_note": "Parking on western side only (left/even side, toward Acorn St). Verified by resident 2026-05-30. TODO: add to OSM."
+    }
+  ]
+}

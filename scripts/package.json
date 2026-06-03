@@ -1,0 +1,13 @@
+{
+  "name": "sweep-dreams-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-permits.mjs",
+    "prepare-data": "node prepare-bundled-data.mjs"
+  },
+  "dependencies": {
+    "node-html-parser": "^6.1.0"
+  }
+}

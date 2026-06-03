@@ -1,0 +1,11 @@
+name = "sweep-dreams-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[triggers]
+crons = ["0 5 * * *"]  # 5am UTC daily — after city updates nightly
+
+[[kv_namespaces]]
+binding = "PERMITS"
+id = ""           # fill after `wrangler kv:namespace create PERMITS`
+preview_id = ""   # fill after `wrangler kv:namespace create PERMITS --preview`

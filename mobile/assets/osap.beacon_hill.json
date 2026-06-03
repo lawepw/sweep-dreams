@@ -1,0 +1,137 @@
+[
+  {
+    "streetName": "Ashburton Place",
+    "numSpaces": 5,
+    "confirmed": 2026,
+    "coordinates": [
+      -71.06257669,
+      42.35900125
+    ]
+  },
+  {
+    "streetName": "Bowdoin Street",
+    "numSpaces": 1,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.0631944,
+      42.36004341
+    ]
+  },
+  {
+    "streetName": "Joy Street",
+    "numSpaces": 2,
+    "confirmed": 2021,
+    "coordinates": [
+      -71.0650362,
+      42.36049906
+    ]
+  },
+  {
+    "streetName": "Joy Street",
+    "numSpaces": 1,
+    "confirmed": 2021,
+    "coordinates": [
+      -71.0652635,
+      42.36094703
+    ]
+  },
+  {
+    "streetName": "Myrtle Street",
+    "numSpaces": 2,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06529137,
+      42.35955154
+    ]
+  },
+  {
+    "streetName": "Mt. Vernon Street",
+    "numSpaces": 1,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06458916,
+      42.35852836
+    ]
+  },
+  {
+    "streetName": "Derne Street",
+    "numSpaces": 2,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06417826,
+      42.35959264
+    ]
+  },
+  {
+    "streetName": "Boylston Street",
+    "numSpaces": 3,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06533503,
+      42.35206737
+    ]
+  },
+  {
+    "streetName": "Boylston Street",
+    "numSpaces": 3,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06599257,
+      42.35231727
+    ]
+  },
+  {
+    "streetName": "Pinckney Street",
+    "numSpaces": 1,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.07147986,
+      42.35909506
+    ]
+  },
+  {
+    "streetName": "Commonwealth Ave",
+    "numSpaces": 2,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.0724798,
+      42.35393219
+    ]
+  },
+  {
+    "streetName": "Hayward Place",
+    "numSpaces": 10,
+    "confirmed": 2017,
+    "coordinates": [
+      -71.06255243,
+      42.35311027
+    ]
+  },
+  {
+    "streetName": "Temple Place",
+    "numSpaces": 4,
+    "confirmed": 2026,
+    "coordinates": [
+      -71.06221933,
+      42.35544476
+    ]
+  },
+  {
+    "streetName": "Boylston Street",
+    "numSpaces": 1,
+    "confirmed": 2022,
+    "coordinates": [
+      -71.063344,
+      42.352277
+    ]
+  },
+  {
+    "streetName": "Cambridge Street",
+    "numSpaces": 2,
+    "confirmed": 2022,
+    "coordinates": [
+      -71.06497231,
+      42.36130153
+    ]
+  }
+]
